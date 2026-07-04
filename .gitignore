@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# IntelliJ local settings
+.idea/
+*.iml
+
+# Local H2 database files
+data/*.mv.db
+data/*.trace.db
+data/*.lock.db
+
+# Local generated files/logs
+data/lab-results.csv
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
